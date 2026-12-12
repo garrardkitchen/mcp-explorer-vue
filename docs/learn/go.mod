@@ -1,6 +1,6 @@
 module github.com/your-username/mcp-explorer-x-docs
 
-go 1.25.5
+go 1.25.14
 
 require (
 	github.com/colinwilson/lotusdocs v0.2.0 // indirect
