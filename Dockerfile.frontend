@@ -2,7 +2,7 @@
 # Frontend image: Vite build → nginx:alpine
 # Used by docker-compose for the separate-services deployment.
 
-ARG NODE_VERSION=22
+ARG NODE_VERSION=24
 ARG APP_VERSION=0.0.0
 ARG VITE_API_BASE_URL=
 

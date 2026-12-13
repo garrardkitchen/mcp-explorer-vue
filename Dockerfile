@@ -3,8 +3,8 @@
 # Vue SPA static assets are baked into the Gateway's wwwroot at build time.
 
 ARG APP_VERSION=0.5.0
-ARG DOTNET_VERSION=10.0
-ARG NODE_VERSION=22
+ARG DOTNET_VERSION=11.0
+ARG NODE_VERSION=24
 ARG VITE_API_BASE_URL=
 
 # ─── Stage 1: Build Vue frontend ──────────────────────────────────────────────
